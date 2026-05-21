@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct TestindSwiftDataApp: App {
@@ -13,5 +14,8 @@ struct TestindSwiftDataApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Todo.self)
     }
 }
+
+
